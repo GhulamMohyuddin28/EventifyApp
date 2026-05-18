@@ -1,6 +1,6 @@
 # Eventify
 
-Eventify is a Flutter-based event management and ticketing application built with Firebase.  
+Eventify is a Flutter-based event management and ticketing application built with Firebase.
 The application allows users to discover events, save favorite events, manage bookings, and generate digital QR-based tickets.
 
 ---
